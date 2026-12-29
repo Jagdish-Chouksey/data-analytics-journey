@@ -10,3 +10,14 @@
 - Used: IF, COUNTIF, SUMIF and AVERAGEIF.
 - Labelled big and bulk orders, and compared sales by city and product.
 - Finding: Delhi had 3 of 6 orders and 1,680 of 2,880 total sales.
+
+## Day 3: Lookups and Profit
+- Used VLOOKUP and XLOOKUP to get data from another sheet
+- Calculated profit for each order
+- Total profit: 950, highest: 300 (Order 3, Delhi, Bag)
+
+## Day 4: Data Cleaning
+- Cleaned names and cities using TRIM and PROPER
+- Removed 1 duplicate row
+- Checked a missing value: average is 625 if left empty, 500 if filled with 0
+- Sorted by sales and filtered by city
