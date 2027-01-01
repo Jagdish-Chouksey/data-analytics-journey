@@ -21,3 +21,10 @@
 - Removed 1 duplicate row
 - Checked a missing value: average is 625 if left empty, 500 if filled with 0
 - Sorted by sales and filtered by city
+
+## Day 5 and 6: Pivot Tables and Dashboard
+- Made pivot tables for sales by city and product
+- Built a dashboard with a column chart and a pie chart
+- Total sales: 2880
+- Delhi is the best city (1680); Bag is the best product (52.1%)
+- Suggestion: promote Bags and Notebooks in Pune
